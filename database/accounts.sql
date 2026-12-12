@@ -1,15 +1,8 @@
 
 -- ========================================
--- NEW STATE RP
--- ACCOUNT DATABASE
--- MySQL
+-- NEW STATE RP - ACCOUNT DATABASE
+-- Import into your existing hosting database
 -- ========================================
-
-CREATE DATABASE IF NOT EXISTS newstate_rp
-CHARACTER SET utf8mb4
-COLLATE utf8mb4_unicode_ci;
-
-USE newstate_rp;
 
 CREATE TABLE IF NOT EXISTS accounts (
     id INT NOT NULL AUTO_INCREMENT,
