@@ -1,4 +1,3 @@
-
 # ========================================
 # NEW STATE RP - SERVER CONFIGURATION
 # SA-MP 0.3.7
@@ -16,7 +15,7 @@ gamemode0 newstate 1
 
 filterscripts
 
-plugins mysql
+plugins mysql.so
 
 announce 0
 query 1
@@ -32,4 +31,3 @@ weapon_rate 40
 
 stream_distance 300.0
 stream_rate 1000
-EOF
