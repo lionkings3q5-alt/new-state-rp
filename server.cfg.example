@@ -1,0 +1,35 @@
+
+# ========================================
+# NEW STATE RP - SERVER CONFIGURATION
+# SA-MP 0.3.7
+# ========================================
+
+echo Executing New State RP Configuration...
+
+lanmode 0
+rcon_password CHANGE_THIS_PASSWORD
+maxplayers 50
+port 7777
+
+hostname New State RP | Mobile Roleplay
+gamemode0 newstate 1
+
+filterscripts
+
+plugins mysql
+
+announce 0
+query 1
+weburl www.newstaterp.com
+language English
+
+mapname San Andreas
+gamemodetext New State RP
+
+onfoot_rate 40
+incar_rate 40
+weapon_rate 40
+
+stream_distance 300.0
+stream_rate 1000
+EOF
